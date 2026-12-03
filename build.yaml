@@ -6,13 +6,13 @@ apps:
   bat:
     type: cargo
     repo: sharkdp/bat
-    version: 0.26.1
+    version: 0.27.0
     tag: v{version}
     package: |
       mkdir -p $ARCHIVE_DIR/share/man/man1
       mkdir -p $ARCHIVE_DIR/share/bash-completion/completions
-      cp target/$TARGET/release/build/bat-*/out/assets/manual/bat.1 $ARCHIVE_DIR/share/man/man1/bat.1 
-      cp target/$TARGET/release/build/bat-*/out/assets/completions/bat.bash $ARCHIVE_DIR/share/bash-completion/completions/bat.bash
+      cp target/$TARGET/release/build/bat/*/out/assets/manual/bat.1 $ARCHIVE_DIR/share/man/man1/bat.1 
+      cp target/$TARGET/release/build/bat/*/out/assets/completions/bat.bash $ARCHIVE_DIR/share/bash-completion/completions/bat.bash
   clangd:
     type: custom
     repo: clangd/clangd
@@ -32,7 +32,7 @@ apps:
   delta:
     type: cargo
     repo: dandavison/delta
-    version: 0.20.1
+    version: 0.23.0
   fd:
     type: cargo
     repo: sharkdp/fd
@@ -156,7 +156,7 @@ apps:
   ripgrep:
     type: cargo
     repo: burntsushi/ripgrep
-    version: 15.2.0
+    version: 16.0.0
     exe_name: rg
     flags: --features=pcre2
     package: |
@@ -164,12 +164,14 @@ apps:
       bin="target/debug/rg"
       mkdir -p $ARCHIVE_DIR/share/man/man1
       mkdir -p $ARCHIVE_DIR/share/bash-completion/completions
+      mkdir -p $ARCHIVE_DIR/share/nu/completions
       $bin --generate man > $ARCHIVE_DIR/share/man/man1/rg.1
       $bin --generate complete-bash > $ARCHIVE_DIR/share/bash-completion/completions/rg.bash
+      $bin --generate complete-nushell > $ARCHIVE_DIR/share/nu/completions/rg.nu
   selene:
     type: cargo
     repo: kampfkarren/selene
-    version: 0.32.0
+    version: 0.33.0
     flags: --no-default-features
   stylua:
     type: cargo
