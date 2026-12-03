@@ -20,6 +20,11 @@
       "aarch64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2025-12-28T2316/bat_0.26.1_aarch64-linux-24.04.tar.gz",
       "x86_64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2025-12-28T2316/bat_0.26.1_x86_64-linux-24.04.tar.gz",
       "x86_64-windows": "https://github.com/hfrentzel/build-hole/releases/download/2025-12-28T2316/bat_0.26.1_x86_64-windows.tar.gz"
+    },
+    "0.27.0": {
+      "aarch64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/bat_0.27.0_aarch64-linux-24.04.tar.gz",
+      "x86_64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/bat_0.27.0_x86_64-linux-24.04.tar.gz",
+      "x86_64-windows": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/bat_0.27.0_x86_64-windows.tar.gz"
     }
   },
   "ripgrep": {
@@ -44,6 +49,11 @@
       "aarch64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-09-01T2210/ripgrep_15.2.0_aarch64-linux-24.04.tar.gz",
       "x86_64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-09-01T2210/ripgrep_15.2.0_x86_64-linux-24.04.tar.gz",
       "x86_64-windows": "https://github.com/hfrentzel/build-hole/releases/download/2026-09-01T2210/ripgrep_15.2.0_x86_64-windows.tar.gz"
+    },
+    "16.0.0": {
+      "aarch64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/ripgrep_16.0.0_aarch64-linux-24.04.tar.gz",
+      "x86_64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/ripgrep_16.0.0_x86_64-linux-24.04.tar.gz",
+      "x86_64-windows": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/ripgrep_16.0.0_x86_64-windows.tar.gz"
     }
   },
   "delta": {
@@ -68,6 +78,11 @@
       "aarch64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-10-11T1751/delta_0.20.1_aarch64-linux-24.04.tar.gz",
       "x86_64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-10-11T1751/delta_0.20.1_x86_64-linux-24.04.tar.gz",
       "x86_64-windows": "https://github.com/hfrentzel/build-hole/releases/download/2026-10-11T1751/delta_0.20.1_x86_64-windows.tar.gz"
+    },
+    "0.23.0": {
+      "aarch64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/delta_0.23.0_aarch64-linux-24.04.tar.gz",
+      "x86_64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/delta_0.23.0_x86_64-linux-24.04.tar.gz",
+      "x86_64-windows": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/delta_0.23.0_x86_64-windows.tar.gz"
     }
   },
   "fd": {
@@ -160,6 +175,11 @@
       "aarch64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-10-11T1751/selene_0.32.0_aarch64-linux-24.04.tar.gz",
       "x86_64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-10-11T1751/selene_0.32.0_x86_64-linux-24.04.tar.gz",
       "x86_64-windows": "https://github.com/hfrentzel/build-hole/releases/download/2026-10-11T1751/selene_0.32.0_x86_64-windows.tar.gz"
+    },
+    "0.33.0": {
+      "aarch64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/selene_0.33.0_aarch64-linux-24.04.tar.gz",
+      "x86_64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/selene_0.33.0_x86_64-linux-24.04.tar.gz",
+      "x86_64-windows": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-03T0327/selene_0.33.0_x86_64-windows.tar.gz"
     }
   },
   "stylua": {
