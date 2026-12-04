@@ -148,6 +148,11 @@
       "aarch64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-09-01T2210/zoxide_0.10.0_aarch64-linux-24.04.tar.gz",
       "x86_64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-09-01T2210/zoxide_0.10.0_x86_64-linux-24.04.tar.gz",
       "x86_64-windows": "https://github.com/hfrentzel/build-hole/releases/download/2026-09-01T2210/zoxide_0.10.0_x86_64-windows.tar.gz"
+    },
+    "0.11.0": {
+      "aarch64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-04T0125/zoxide_0.11.0_aarch64-linux-24.04.tar.gz",
+      "x86_64-linux-24.04": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-04T0125/zoxide_0.11.0_x86_64-linux-24.04.tar.gz",
+      "x86_64-windows": "https://github.com/hfrentzel/build-hole/releases/download/2026-12-04T0125/zoxide_0.11.0_x86_64-windows.tar.gz"
     }
   },
   "selene": {
