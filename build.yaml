@@ -150,7 +150,7 @@ apps:
   nushell:
     type: cargo
     repo: nushell/nushell
-    version: 0.104.0
+    version: 0.117.0
     exe_name: nu
     flags: --features=static-link-openssl
   ripgrep:
