@@ -97,7 +97,7 @@ apps:
   lua-language-server:
     type: custom
     repo: LuaLS/lua-language-server
-    version: 3.19.2
+    version: 3.19.4
     recurse: true
     no_verify: true
     package: |
@@ -112,7 +112,7 @@ apps:
     package_windows: |
       curl -LO https://github.com/LuaLS/lua-language-server/releases/download/$VERSION/lua-language-server-$VERSION-win32-x64.zip
       mkdir -p $ARCHIVE_DIR/share/lua
-      unzip lua-language-server-$VERSION-win32-x64.zip -d $ARCHIVE_DIR/share/lua
+      tar -xf lua-language-server-$VERSION-win32-x64.zip -C $ARCHIVE_DIR/share/lua
       echo -e '@echo off\n"%USERPROFILE%/.local/share/lua/bin/lua-language-server.exe" %*' > $ARCHIVE_DIR/bin/lua-language-server.cmd
   neovim:
     type: custom
@@ -176,7 +176,7 @@ apps:
   stylua:
     type: cargo
     repo: johnnymorganz/stylua
-    version: 2.6.0
+    version: 2.7.0
     tag: v{version}
   tmux:
     type: custom
